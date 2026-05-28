@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdeldjebar Ismail — Labs</title>
+<meta name="description" content="Un espace dédié à anticiper comment les nouvelles technologies transformeront les expériences digitales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- LOADING SCREEN -->
+<div id="loader">
+  <div class="loader-inner">
+    <span class="loader-name">A.ISMAIL</span>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <span class="loader-pct">0%</span>
+  </div>
+</div>
+
+<!-- CANVAS WEBGL -->
+<canvas id="gl-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">A.Ismail — Labs</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-menu" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="section-hero">
+  <div class="hero-content">
+    <p class="eyebrow" data-reveal>Digital Innovation Labs</p>
+    <h1 class="hero-title" data-reveal>
+      <span class="line">ABDELDJEBAR</span>
+      <span class="line gold">ISMAIL</span>
+    </h1>
+    <p class="hero-sub" data-reveal>Un espace dédié à anticiper comment les nouvelles technologies transformeront les expériences digitales et les produits de demain.</p>
+    <a href="#work" class="btn-outline" data-reveal>
+      Explorer le travail
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 7h12M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="mi">Innovation Digitale<em>✦</em></span>
+    <span class="mi">Expériences 3D<em>✦</em></span>
+    <span class="mi">Interfaces du Futur<em>✦</em></span>
+    <span class="mi">R&D Technologique<em>✦</em></span>
+    <span class="mi">Produits Digitaux<em>✦</em></span>
+    <span class="mi">WebGL & GLSL<em>✦</em></span>
+    <span class="mi">Intelligence Artificielle<em>✦</em></span>
+    <span class="mi">Innovation Digitale<em>✦</em></span>
+    <span class="mi">Expériences 3D<em>✦</em></span>
+    <span class="mi">Interfaces du Futur<em>✦</em></span>
+    <span class="mi">R&D Technologique<em>✦</em></span>
+    <span class="mi">Produits Digitaux<em>✦</em></span>
+    <span class="mi">WebGL & GLSL<em>✦</em></span>
+    <span class="mi">Intelligence Artificielle<em>✦</em></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section-about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-label" data-reveal>À propos</div>
+        <h2 class="section-title" data-reveal>Construire des <em>expériences</em> qui redéfinissent le possible</h2>
+        <p class="body-text" data-reveal>Je suis un créateur à l'intersection du design, de l'ingénierie et de l'innovation. Mon travail consiste à anticiper les technologies émergentes et à les transformer en expériences concrètes.</p>
+        <p class="body-text" data-reveal>Fondateur d'<strong>Evolink</strong>, une plateforme FTTH nouvelle génération, je conçois des outils qui simplifient des systèmes complexes et créent de la valeur réelle.</p>
+        <div class="stats-grid" data-reveal>
+          <div class="stat"><span class="stat-n">+8</span><span class="stat-l">Ans d'expérience</span></div>
+          <div class="stat"><span class="stat-n">30+</span><span class="stat-l">Projets livrés</span></div>
+          <div class="stat"><span class="stat-n">3</span><span class="stat-l">Produits SaaS</span></div>
+          <div class="stat"><span class="stat-n">∞</span><span class="stat-l">Curiosité</span></div>
+        </div>
+      </div>
+      <div class="about-canvas-wrap" data-reveal>
+        <canvas id="canvas-about" class="sub-canvas"></canvas>
+        <div class="canvas-badge">Blob Shader — GLSL</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="work" class="section-work">
+  <div class="container">
+    <div class="work-header">
+      <div>
+        <div class="section-label" data-reveal>Travaux récents</div>
+        <h2 class="section-title" data-reveal>Projets Sélectionnés</h2>
+      </div>
+      <span class="work-count" data-reveal>04 projets</span>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card card-large" data-reveal>
+        <canvas class="proj-canvas" data-shader="fluid"></canvas>
+        <div class="card-info">
+          <span class="card-tag">SaaS · Fibre Optique</span>
+          <h3 class="card-title">Evolink — Plateforme FTTH</h3>
+          <p class="card-desc">Système complet de gestion des interventions fibre optique avec suivi temps réel et calcul automatisé des rémunérations.</p>
+          <a href="#" class="card-link">Voir le projet →</a>
+        </div>
+      </article>
+
+      <article class="project-card card-small" data-reveal>
+        <canvas class="proj-canvas" data-shader="plasma"></canvas>
+        <div class="card-info">
+          <span class="card-tag">R&D · IA</span>
+          <h3 class="card-title">AI Dashboard</h3>
+          <p class="card-desc">Interface intelligente avec analyse prédictive et visualisations en temps réel.</p>
+          <a href="#" class="card-link">Voir →</a>
+        </div>
+      </article>
+
+      <article class="project-card card-small" data-reveal>
+        <canvas class="proj-canvas" data-shader="wave"></canvas>
+        <div class="card-info">
+          <span class="card-tag">Système · Rémunération</span>
+          <h3 class="card-title">Récap FREE</h3>
+          <p class="card-desc">Import intelligent des fichiers FREE, calcul des pénalités et distribution des gains nets.</p>
+          <a href="#" class="card-link">Voir →</a>
+        </div>
+      </article>
+
+      <article class="project-card card-full" data-reveal>
+        <canvas class="proj-canvas" data-shader="nebula"></canvas>
+        <div class="card-info card-info-full">
+          <span class="card-tag">Backend · FastAPI</span>
+          <h3 class="card-title">Evolink Core API</h3>
+          <p class="card-desc">Infrastructure Python/FastAPI/Supabase haute performance pour la gestion des données terrain en temps réel avec rate limiting et IDOR protection.</p>
+          <a href="#" class="card-link">Voir le projet →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section-services">
+  <div class="container">
+    <div class="section-label" data-reveal>Ce que je fais</div>
+    <h2 class="section-title" data-reveal>Expertise & <em>Savoir-faire</em></h2>
+    <div class="services-grid">
+      <div class="service-item" data-reveal>
+        <span class="svc-num">01</span>
+        <h3 class="svc-name">Conception Produit</h3>
+        <p class="svc-desc">De l'idée au produit fini, je conçois des solutions digitales centrées sur l'utilisateur.</p>
+      </div>
+      <div class="service-item" data-reveal>
+        <span class="svc-num">02</span>
+        <h3 class="svc-name">Full-Stack Dev</h3>
+        <p class="svc-desc">React, FastAPI, Python, Supabase — architecture robuste et scalable.</p>
+      </div>
+      <div class="service-item" data-reveal>
+        <span class="svc-num">03</span>
+        <h3 class="svc-name">WebGL & GLSL</h3>
+        <p class="svc-desc">Shaders custom, effets fluides — des interfaces qui repoussent les limites du web.</p>
+      </div>
+      <div class="service-item" data-reveal>
+        <span class="svc-num">04</span>
+        <h3 class="svc-name">Intelligence Artificielle</h3>
+        <p class="svc-desc">Intégration d'IA : automatisation, analyse prédictive et agents intelligents.</p>
+      </div>
+      <div class="service-item" data-reveal>
+        <span class="svc-num">05</span>
+        <h3 class="svc-name">Systèmes SaaS</h3>
+        <p class="svc-desc">Plateformes multi-tenant avec gestion avancée des utilisateurs et données.</p>
+      </div>
+      <div class="service-item" data-reveal>
+        <span class="svc-num">06</span>
+        <h3 class="svc-name">R&D Technologique</h3>
+        <p class="svc-desc">Exploration des technologies émergentes pour créer des avantages concurrentiels.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-contact">
+  <div class="container contact-inner">
+    <div class="section-label" data-reveal>Contact</div>
+    <h2 class="contact-title" data-reveal>Travaillons<br><em>Ensemble</em></h2>
+    <p class="body-text" data-reveal style="max-width:440px;margin:0 auto 48px;">Vous avez un projet ambitieux ? Une idée à transformer ? Je suis disponible pour des collaborations qui ont de l'impact.</p>
+    <div class="contact-links" data-reveal>
+      <a href="mailto:ismail@evolink.fr" class="btn-primary">ismail@evolink.fr</a>
+      <a href="#" class="btn-outline">LinkedIn</a>
+      <a href="#" class="btn-outline">GitHub</a>
+    </div>
+    <canvas id="canvas-contact" class="contact-canvas"></canvas>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-copy">© 2025 Abdeldjebar Ismail — Tous droits réservés</span>
+  <span class="footer-logo">A.ISMAIL LABS</span>
+</footer>
+
+<script src="js/glsl-utils.js"></script>
+<script src="js/shaders.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
